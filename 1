@@ -1,0 +1,1178 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>دليل شامل لمستشفيات ومراكز الغسيل الكلوي في الرياض</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <style>
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .serif {
+            font-family: 'Crimson Text', serif;
+        }
+        
+        .hero-overlay {
+            background: linear-gradient(135deg, rgba(30, 58, 138, 0.9) 0%, rgba(30, 58, 138, 0.7) 100%);
+        }
+        
+        .toc-fixed {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 280px;
+            height: 100vh;
+            background: linear-gradient(180deg, #1e3a8a 0%, #1e40af 100%);
+            z-index: 1000;
+            overflow-y: auto;
+            padding: 2rem 1.5rem;
+        }
+        
+        .main-content {
+            margin-left: 280px;
+            min-height: 100vh;
+        }
+        
+        .section-spacing {
+            padding: 4rem 0;
+        }
+        
+        .bento-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            grid-template-rows: auto auto;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .bento-main {
+            grid-row: 1 / -1;
+            position: relative;
+            overflow: hidden;
+            border-radius: 1rem;
+        }
+        
+        .bento-side {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-radius: 1rem;
+            padding: 2rem;
+        }
+        
+        .chart-container {
+            background: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            margin: 2rem 0;
+        }
+        
+        .citation-link {
+            color: #1e40af;
+            text-decoration: none;
+            font-size: 0.875rem;
+            font-weight: 500;
+        }
+        
+        .citation-link:hover {
+            text-decoration: underline;
+        }
+        
+        .pull-quote {
+            border-right: 4px solid #1e40af;
+            padding-right: 2rem;
+            margin: 3rem 0;
+            font-size: 1.125rem;
+            font-style: italic;
+            color: #374151;
+        }
+        
+        @media (max-width: 1024px) {
+            .toc-fixed {
+                transform: translateX(-100%);
+                transition: transform 0.3s ease;
+            }
+            
+            .toc-fixed.mobile-open {
+                transform: translateX(0);
+            }
+            
+            .main-content {
+                margin-left: 0;
+            }
+            
+            .bento-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto auto auto;
+            }
+            
+            .bento-main {
+                grid-row: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding-left: 1rem;
+                padding-right: 1rem;
+            }
+
+            .bento-grid {
+                gap: 1rem;
+            }
+
+            .bento-main h1 {
+                font-size: 1.875rem;
+                line-height: 2.25rem;
+            }
+
+            .bento-main p {
+                font-size: 1rem;
+            }
+
+            .bento-main .space-y-6 > div {
+                padding: 0.5rem;
+            }
+
+            .bento-main .space-y-6 > div > div {
+                padding: 0.5rem;
+            }
+
+            .bento-side {
+                padding: 1rem;
+            }
+
+            .bento-side h3 {
+                font-size: 1.125rem;
+            }
+
+            .bento-side p {
+                font-size: 0.875rem;
+                word-break: break-word;
+            }
+
+            .table-container {
+                overflow-x: auto;
+            }
+        }
+    </style>
+  <base target="_blank">
+</head>
+
+  <body class="bg-gray-50">
+    <!-- Table of Contents -->
+    <nav class="toc-fixed text-white">
+      <div class="mb-8">
+        <h2 class="text-xl font-bold mb-4 text-blue-100">جدول المحتويات</h2>
+      </div>
+      <ul class="space-y-3 text-sm">
+        <li>
+          <a href="#hero" class="block hover:text-blue-200 transition-colors">الملخص التنفيذي</a>
+        </li>
+        <li>
+          <a href="#diaverum" class="block hover:text-blue-200 transition-colors">مراكز Diaverum</a>
+        </li>
+        <li>
+          <a href="#government" class="block hover:text-blue-200 transition-colors">المراكز الحكومية</a>
+        </li>
+        <li>
+          <a href="#private" class="block hover:text-blue-200 transition-colors">المراكز الخاصة</a>
+        </li>
+        <li>
+          <a href="#hospitals" class="block hover:text-blue-200 transition-colors">المستشفيات الخاصة</a>
+        </li>
+        <li>
+          <a href="#academic" class="block hover:text-blue-200 transition-colors">المراكز الأكاديمية</a>
+        </li>
+        <li>
+          <a href="#future" class="block hover:text-blue-200 transition-colors">التطورات المستقبلية</a>
+        </li>
+        <li>
+          <a href="#recommendations" class="block hover:text-blue-200 transition-colors">توصيات المندوبين</a>
+        </li>
+      </ul>
+
+      <div class="mt-12 pt-8 border-t border-blue-400">
+        <p class="text-xs text-blue-200 mb-2">مراكز الغسيل الكلوي</p>
+        <p class="text-2xl font-bold">20+</p>
+        <p class="text-xs text-blue-200 mt-4">إجمالي الأجهزة</p>
+        <p class="text-2xl font-bold">500+</p>
+      </div>
+    </nav>
+
+    <!-- Mobile TOC Toggle -->
+    <button id="mobile-toc-toggle" class="lg:hidden fixed top-4 left-4 z-[1100] bg-blue-800 text-white p-3 rounded-full shadow-lg">
+      <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Hero Section -->
+      <section id="hero" class="relative">
+        <div class="bento-grid container mx-auto px-8 py-12">
+          <!-- Main Hero Content -->
+          <div class="bento-main">
+            <img src="https://kimi-web-img.moonshot.cn/img/image.made-in-china.com/0b08fc0ad8960a63ca1293ec8c03e70c5dc70da5.webp" alt="تجهيزات طبية في وحدة غسيل كلوي" class="w-full h-full object-cover" size="wallpaper" aspect="wide" style="photo" query="وحدة غسيل كلوي تجهيزات طبية" referrerpolicy="no-referrer" data-modified="1" data-score="0.00"/>
+            <div class="hero-overlay absolute inset-0 flex items-center justify-center">
+              <div class="text-center text-white px-8">
+                <h1 class="serif text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                  <em>دليل شامل</em>
+                  <br/>
+                  لمستشفيات ومراكز
+                  <br/>
+                  الغسيل الكلوي في الرياض
+                </h1>
+                <p class="text-xl opacity-90 max-w-2xl mx-auto">
+                  تحليل استراتيجي لسوق الرعاية الكلوية في العاصمة السعودية
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Key Highlights -->
+          <div class="bento-side">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">أبرز المعطيات</h3>
+            <div class="space-y-4">
+              <div class="flex items-center">
+                <div class="w-3 h-3 bg-blue-600 rounded-full ml-3"></div>
+                <span class="text-gray-700">أكثر من 20 مركزاً متخصصاً</span>
+              </div>
+              <div class="flex items-center">
+                <div class="w-3 h-3 bg-blue-600 rounded-full ml-3"></div>
+                <span class="text-gray-700">125 جهازاً في أكبر مركز</span>
+              </div>
+              <div class="flex items-center">
+                <div class="w-3 h-3 bg-blue-600 rounded-full ml-3"></div>
+                <span class="text-gray-700">تواجد دولي متنامي</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Market Overview -->
+          <div class="bento-side">
+            <h3 class="text-xl font-bold text-gray-800 mb-4">نظرة عامة على السوق</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">
+              يهيمن القطاع الحكومي على السعة الكبيرة، بينما يتوسع القطاع الخاص والدولي بوتيرة متسارعة، مما يخلق بيئة تنافسية ديناميكية.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Executive Summary -->
+      <section class="section-spacing bg-white">
+        <div class="container mx-auto px-8">
+          <div class="max-w-4xl mx-auto">
+            <div class="pull-quote">
+              &#34;يوجد في الرياض أكثر من 20 مركزاً ومستشفى متخصصاً في الغسيل الكلوي، تتراوح سعاتها من 9 إلى 125 جهازاً. أكبرها مركز الملك سلمان لأمراض الكلى (125 جهازاً)، وDiaverum تسيطر على 3 مراكز كبرى (107 محطة إجمالاً).&#34;
+            </div>
+
+            <div class="prose prose-lg max-w-none">
+              <p class="text-xl leading-relaxed text-gray-700 mb-8">
+                يمثل سوق الرعاية الكلوي في الرياض فرصة استثمارية كبيرة للشركات العاملة في هذا المجال، حيث يجمع بين الطلب المتزايد على الخدمات الطبية والدعم الحكومي القوي للقطاع الصحي. ومع تزايد معدلات الإصابة بأمراض الكلى المزمنة، أصبحت الحاجة إلى توسيع البنية التحتية لخدمات الغسيل الكلوي أولوية وطنية.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Diaverum Centers -->
+      <section id="diaverum" class="section-spacing bg-gray-50">
+        <div class="container mx-auto px-8">
+          <h2 class="serif text-3xl font-bold text-gray-800 mb-8 text-center">مراكز Diaverum للغسيل الكلوي</h2>
+
+          <div class="max-w-4xl mx-auto mb-12">
+            <p class="text-lg text-gray-700 leading-relaxed mb-6">
+              تُعد شركة <strong>Diaverum</strong> من أكبر مزودي خدمات الرعاية الكلوية عالمياً، حيث تدير <strong>457 عيادة</strong> في أكثر من <strong>22 دولة</strong> عبر أربع قارات، وتقدم رعاية لأكثر من <strong>39,500 مريض</strong> على مستوى العالم <a href="#ref-721" class="citation-link">[721]</a>.
+            </p>
+            <p class="text-lg text-gray-700 leading-relaxed">
+              في المملكة العربية السعودية، تُعتبر Diaverum <strong>أكبر مزود لخدمات الرعاية الكلوية</strong> في منطقة الشرق الأوسط، حيث تقدم خدماتها منذ عام 2011 وتخدم حاليًا أكثر من <strong>4,300 مريض</strong> غسيل كلوي <a href="#ref-721" class="citation-link">[721]</a>.
+            </p>
+          </div>
+
+          <!-- Diaverum Centers Comparison -->
+          <div class="grid lg:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <div class="flex items-center mb-4">
+                <i class="fas fa-hospital text-blue-600 text-2xl ml-3"></i>
+                <h3 class="text-xl font-bold text-gray-800">مستشفى الأمير محمد بن عبدالعزيز</h3>
+              </div>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">عدد المحطات:</span>
+                  <span class="font-bold text-blue-600">48</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">سنة الافتتاح:</span>
+                  <span class="font-semibold">2014</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">حي الروابي</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">القدرة:</span>
+                  <span class="font-semibold">200 مريض</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <div class="flex items-center mb-4">
+                <i class="fas fa-clinic-medical text-blue-600 text-2xl ml-3"></i>
+                <h3 class="text-xl font-bold text-gray-800">العوالي</h3>
+              </div>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">عدد المحطات:</span>
+                  <span class="font-bold text-blue-600">30</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">سنة الافتتاح:</span>
+                  <span class="font-semibold">2016</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">الدائري الغربي</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">التخصص:</span>
+                  <span class="text-sm">خدمة Fly Back</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <div class="flex items-center mb-4">
+                <i class="fas fa-star text-blue-600 text-2xl ml-3"></i>
+                <h3 class="text-xl font-bold text-gray-800">الرعاية المتكاملة IRCC</h3>
+              </div>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">عدد المحطات:</span>
+                  <span class="font-bold text-blue-600">29</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">سنة الافتتاح:</span>
+                  <span class="font-semibold">2017</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">وسط الرياض</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">التقييم:</span>
+                  <span class="font-semibold text-green-600">ممتاز</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-xl p-6 shadow-lg">
+            <h4 class="text-lg font-bold text-gray-800 mb-4">مميزات مراكز Diaverum</h4>
+            <div class="grid md:grid-cols-2 gap-6">
+              <div>
+                <h5 class="font-semibold text-gray-700 mb-2">الخدمات المتكاملة</h5>
+                <ul class="text-gray-600 space-y-1">
+                  <li>• فريق طبي متكامل (أطباء، ممرضات، أخصائيون)</li>
+                  <li>• وجبات صحية وواي فاي مجاني</li>
+                  <li>• برنامج d.HOLIDAY للسفر</li>
+                </ul>
+              </div>
+              <div>
+                <h5 class="font-semibold text-gray-700 mb-2">التغطية الجغرافية</h5>
+                <ul class="text-gray-600 space-y-1">
+                  <li>• شرق الرياض (الروابي)</li>
+                  <li>• شمال غرب الرياض (العوالي)</li>
+                  <li>• وسط الرياض (المتميز)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Government Centers -->
+      <section id="government" class="section-spacing bg-white">
+        <div class="container mx-auto px-8">
+          <h2 class="serif text-3xl font-bold text-gray-800 mb-8 text-center">المراكز الحكومية والتخصصية الكبرى</h2>
+
+          <!-- King Salman Center -->
+          <div class="mb-12">
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-8 mb-8">
+              <div class="flex items-center mb-6">
+                <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mr-6">
+                  <i class="fas fa-crown text-white text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="text-2xl font-bold text-gray-800">مركز الملك سلمان لأمراض الكلى</h3>
+                  <p class="text-gray-600">أكبر مركز غسيل كلوي في المملكة العربية السعودية</p>
+                </div>
+              </div>
+
+              <div class="grid lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl p-6">
+                  <h4 class="font-bold text-gray-800 mb-4">البنية التشغيلية</h4>
+                  <div class="space-y-2">
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">السنة:</span>
+                      <span class="font-semibold">2004</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">السعة:</span>
+                      <span class="font-bold text-blue-600">125 جهاز</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">المرضى:</span>
+                      <span class="font-semibold">500 مريض</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">الكوادر:</span>
+                      <span class="font-semibold">290 موظف</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6">
+                  <h4 class="font-bold text-gray-800 mb-4">الإنتاجية</h4>
+                  <div class="space-y-2">
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">جلسات شهرياً:</span>
+                      <span class="font-bold text-green-600">3,500</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">جلسات سنوياً:</span>
+                      <span class="font-semibold">42,000</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">الأقسام:</span>
+                      <span class="font-semibold">45 قسم</span>
+                    </div>
+                    <div class="flex justify-between">
+                      <span class="text-gray-600">اللجان:</span>
+                      <span class="font-semibold">19 لجنة</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6">
+                  <h4 class="font-bold text-gray-800 mb-4">التجهيزات</h4>
+                  <div class="space-y-2">
+                    <div class="text-sm text-gray-600">
+                      <strong>الجيل الأول:</strong>
+                      <br/>
+                      100 جهاز Fresenius 4008B
+                      <br/>
+                      25 جهاز B.Braun Dialog
+                    </div>
+                    <div class="text-sm text-gray-600 mt-2">
+                      <strong>الجيل الحالي:</strong>
+                      <br/>
+                      125 جهاز بأحدث التقنيات
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Expansion Plans -->
+            <div class="bg-white rounded-xl p-6 shadow-lg border-l-4 border-blue-600">
+              <h4 class="text-lg font-bold text-gray-800 mb-4">
+                <i class="fas fa-expand-arrows-alt text-blue-600 ml-2"></i>
+                مشروع التوسع الجاري
+              </h4>
+              <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                  <h5 class="font-semibold text-gray-700 mb-2">مشروع الشيخ محمد بن عبدالله الجميح</h5>
+                  <ul class="text-gray-600 space-y-1 text-sm">
+                    <li>• مبنى مركز غسيل كلوي من 4 طوابق</li>
+                    <li>• مساحة بناء 2,237 متراً مربعاً</li>
+                    <li>• استيعاب 84 مريضاً يومياً</li>
+                    <li>• دعم 13,000 جلسة علاجية سنوياً</li>
+                  </ul>
+                </div>
+                <div>
+                  <h5 class="font-semibold text-gray-700 mb-2">مرافق إضافية</h5>
+                  <ul class="text-gray-600 space-y-1 text-sm">
+                    <li>• مبنى مواقف سيارات متعدد الطوابق</li>
+                    <li>• مساحة 4,560 متراً مربعاً</li>
+                    <li>• تحت إدارة برنامج التشغيل الذاتي</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Other Government Centers -->
+          <div class="grid lg:grid-cols-2 gap-8">
+            <div class="bg-gray-50 rounded-xl p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-4">مستشفى الملك فيصل التخصصي</h3>
+              <div class="space-y-3">
+                <div class="flex items-center">
+                  <i class="fas fa-map-marker-alt text-blue-600 ml-3"></i>
+                  <span class="text-gray-700">شارع القصر، حي القصر</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">زراعة الكلى سنوياً:</span>
+                  <span class="font-bold text-blue-600">500 عملية</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">المتابعة:</span>
+                  <span class="font-semibold">5,000+ متلقي</span>
+                </div>
+                <p class="text-sm text-gray-600 mt-4">
+                  <strong>التخصص:</strong> زراعة الكلى والبنكرياس، رعاية متكاملة قبل وبعد العملية.
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-gray-50 rounded-xl p-6">
+              <h3 class="text-xl font-bold text-gray-800 mb-4">مستشفى الحرس الوطني</h3>
+              <div class="space-y-3">
+                <div class="flex items-center">
+                  <i class="fas fa-map-marker-alt text-blue-600 ml-3"></i>
+                  <span class="text-gray-700">شارع السلام، حي الملز</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">السعة الإجمالية:</span>
+                  <span class="font-bold text-blue-600">4,419 سرير</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">العمليات (2024):</span>
+                  <span class="font-semibold">59,029</span>
+                </div>
+                <p class="text-sm text-gray-600 mt-4">
+                  <strong>التغطية:</strong> 6 مراكز غسيل كلوي ضمن شبكة المدن الطبية.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Private Medical Centers -->
+      <section id="private" class="section-spacing bg-gray-50">
+        <div class="container mx-auto px-8">
+          <h2 class="serif text-3xl font-bold text-gray-800 mb-8 text-center">المراكز الطبية الخاصة</h2>
+
+          <div class="grid lg:grid-cols-2 gap-8 mb-12">
+            <!-- KIMS Health -->
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mr-6">
+                  <i class="fas fa-heart text-white text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-gray-800">مركز كيمس هيلث الطبي</h3>
+                  <p class="text-gray-600">وحدة الغسيل المتخصصة</p>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">مركز جرير الطبي، حي الملز</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">وحدات الغسيل:</span>
+                  <span class="font-bold text-blue-600">14 وحدة</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">غرف العزل:</span>
+                  <span class="font-semibold">2 غرفة</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الفريق:</span>
+                  <span class="text-sm">أطباء معتمدون، ممرضات، فنيون</span>
+                </div>
+              </div>
+
+              <div class="mt-6 p-4 bg-blue-50 rounded-lg">
+                <h5 class="font-semibold text-gray-800 mb-2">المميزات</h5>
+                <ul class="text-sm text-gray-600 space-y-1">
+                  <li>• بيئة &#34;دخول ومغادرة&#34; بدون إقامة</li>
+                  <li>• وحدات خاصة وVIP</li>
+                  <li>• خدمة استلام وتوصيل مجانية</li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Nephrocare -->
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+              <div class="flex items-center mb-6">
+                <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mr-6">
+                  <i class="fas fa-globe text-white text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="text-xl font-bold text-gray-800">النزهة نيفروكير</h3>
+                  <p class="text-gray-600">علامة Fresenius الألمانية</p>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">حي النزهة</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">سنة الافتتاح:</span>
+                  <span class="font-semibold">2022</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الانتماء:</span>
+                  <span class="font-bold text-green-600">Fresenius Medical Care</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">المواقف:</span>
+                  <span class="text-green-600 font-semibold">مجانية</span>
+                </div>
+              </div>
+
+              <div class="mt-6 p-4 bg-green-50 rounded-lg">
+                <h5 class="font-semibold text-gray-800 mb-2">المميزات الدولية</h5>
+                <ul class="text-sm text-gray-600 space-y-1">
+                  <li>• معايير Fresenius العالمية</li>
+                  <li>• مرحب بالضيوف الدوليين</li>
+                  <li>• توافر لغات متعددة</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Additional Private Centers -->
+          <div class="grid lg:grid-cols-2 gap-8">
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <h3 class="text-lg font-bold text-gray-800 mb-4">ديماس الطبي</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">طريق الملك عبدالعزيز، مخرج 5</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">المحطات:</span>
+                  <span class="font-bold text-blue-600">41 محطة</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">التوسع المخطط:</span>
+                  <span class="text-green-600 font-semibold">مركز ثالث 2026</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الشراكات:</span>
+                  <span class="text-sm">إنعاية، جلوب ميد، تعاونية، بوبا</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <h3 class="text-lg font-bold text-gray-800 mb-4">مركز الخوالد</h3>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">سوق الخوالد، حي الورود</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">ساعات العمل:</span>
+                  <span class="text-sm">6:30 ص - 8:00 م</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">أيام العمل:</span>
+                  <span class="text-sm">الأحد-الخميس، السبت</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الاتصال:</span>
+                  <span class="text-sm">055 130 2953</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Private Hospitals -->
+      <section id="hospitals" class="section-spacing bg-white">
+        <div class="container mx-auto px-8">
+          <h2 class="serif text-3xl font-bold text-gray-800 mb-8 text-center">المستشفيات الخاصة الرئيسية</h2>
+
+          <div class="grid lg:grid-cols-3 gap-8">
+            <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-xl p-6">
+              <div class="flex items-center mb-4">
+                <i class="fas fa-user-md text-blue-600 text-2xl ml-3"></i>
+                <h3 class="text-lg font-bold text-gray-800">مستشفى الدكتور المشاري</h3>
+              </div>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">حي النفل</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الأجهزة:</span>
+                  <span class="font-bold text-blue-600">9 أجهزة</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الأجهزة:</span>
+                  <span class="text-sm">Dialog، B. Braun</span>
+                </div>
+                <p class="text-sm text-gray-600 mt-4">
+                  <strong>النهج:</strong> معاملة المرضى كأفراد من العائلة
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-6">
+              <div class="flex items-center mb-4">
+                <i class="fas fa-hospital text-green-600 text-2xl ml-3"></i>
+                <h3 class="text-lg font-bold text-gray-800">المستشفى السعودي الألماني</h3>
+              </div>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">الدائري الشرقي</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">التخصص:</span>
+                  <span class="font-bold text-green-600">زراعة الكلى المعتمدة</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الشراكة:</span>
+                  <span class="text-sm">سعودية-ألمانية</span>
+                </div>
+                <p class="text-sm text-gray-600 mt-4">
+                  <strong>الفريق:</strong> استشاريون متخصصون في أمراض الكلى
+                </p>
+              </div>
+            </div>
+
+            <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-xl p-6">
+              <div class="flex items-center mb-4">
+                <i class="fas fa-clinic-medical text-purple-600 text-2xl ml-3"></i>
+                <h3 class="text-lg font-bold text-gray-800">مستشفى دلة</h3>
+              </div>
+              <div class="space-y-3">
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الموقع:</span>
+                  <span class="text-sm">حي المسمك</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الخدمات:</span>
+                  <span class="text-sm">غسيل حاد ومزمن</span>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-gray-600">الدعم:</span>
+                  <span class="text-sm">مختبر CAP معتمد</span>
+                </div>
+                <p class="text-sm text-gray-600 mt-4">
+                  <strong>التجهيزات:</strong> قسم أشعة مجهز، وحدة عناية مركزة
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Academic Centers -->
+      <section id="academic" class="section-spacing bg-gray-50">
+        <div class="container mx-auto px-8">
+          <h2 class="serif text-3xl font-bold text-gray-800 mb-8 text-center">المراكز الأكاديمية والجامعية</h2>
+
+          <div class="grid lg:grid-cols-2 gap-8">
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+              <div class="flex items-center mb-6">
+                <i class="fas fa-university text-blue-600 text-3xl ml-4"></i>
+                <div>
+                  <h3 class="text-xl font-bold text-gray-800">مستشفى الملك فهد الجامعي</h3>
+                  <p class="text-gray-600">جامعة الإمام عبدالرحمن بن فيصل</p>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-start">
+                  <i class="fas fa-map-marker-alt text-blue-600 ml-3 mt-1"></i>
+                  <div>
+                    <p class="font-semibold text-gray-800">الموقع الرئيسي</p>
+                    <p class="text-gray-600">الدمام</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <i class="fas fa-network-wired text-blue-600 ml-3 mt-1"></i>
+                  <div>
+                    <p class="font-semibold text-gray-800">المرافق في الرياض</p>
+                    <p class="text-gray-600">شراكات تعليمية وبحثية</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <i class="fas fa-chalkboard-teacher text-blue-600 ml-3 mt-1"></i>
+                  <div>
+                    <p class="font-semibold text-gray-800">الدور</p>
+                    <p class="text-gray-600">تدريب الأطباء والمقيمين في تخصص أمراض الكلى</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+              <div class="flex items-center mb-6">
+                <i class="fas fa-star-of-life text-green-600 text-3xl ml-4"></i>
+                <div>
+                  <h3 class="text-xl font-bold text-gray-800">مركز الأمير نايف</h3>
+                  <p class="text-gray-600">لأمراض الكلى والغسيل</p>
+                </div>
+              </div>
+
+              <div class="space-y-4">
+                <div class="flex items-start">
+                  <i class="fas fa-map-marker-alt text-green-600 ml-3 mt-1"></i>
+                  <div>
+                    <p class="font-semibold text-gray-800">العنوان</p>
+                    <p class="text-gray-600">شارع الأندلس، حي القصر</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <i class="fas fa-stethoscope text-green-600 ml-3 mt-1"></i>
+                  <div>
+                    <p class="font-semibold text-gray-800">التخصص</p>
+                    <p class="text-gray-600">أمراض الكلى والغسيل الكلوي فقط</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <i class="fas fa-shield-alt text-green-600 ml-3 mt-1"></i>
+                  <div>
+                    <p class="font-semibold text-gray-800">الدعم</p>
+                    <p class="text-gray-600">حكومي (يحمل اسم الأمير نايف بن عبدالعزيز)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Future Developments -->
+      <section id="future" class="section-spacing bg-white">
+        <div class="container mx-auto px-8">
+          <h2 class="serif text-3xl font-bold text-gray-800 mb-8 text-center">التطورات المستقبلية والفرص التجارية</h2>
+
+          <!-- Planned Expansions -->
+          <div class="mb-12">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">التوسعات المخططة</h3>
+            <div class="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-8 text-white mb-8">
+              <div class="text-center mb-6">
+                <h4 class="text-2xl font-bold mb-2">مشاريع وزارة الصحة 2026</h4>
+                <p class="text-blue-100">استثمارات ضخمة في مجال الرعاية الكلوية</p>
+              </div>
+
+              <div class="grid lg:grid-cols-3 gap-6 text-center">
+                <div>
+                  <div class="text-4xl font-bold mb-2">750</div>
+                  <div class="text-blue-100">جهاز غسيل كلوي جديد</div>
+                </div>
+                <div>
+                  <div class="text-4xl font-bold mb-2">6</div>
+                  <div class="text-blue-100">مستشفيات جديدة</div>
+                </div>
+                <div>
+                  <div class="text-4xl font-bold mb-2">1,100</div>
+                  <div class="text-blue-100">سرير طبي</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <h4 class="text-lg font-bold text-gray-800 mb-4">المدن المستهدفة للتوسع</h4>
+              <div class="grid md:grid-cols-3 gap-4">
+                <div class="text-center p-4 bg-gray-50 rounded-lg">
+                  <i class="fas fa-map-marker-alt text-blue-600 text-xl mb-2"></i>
+                  <p class="font-semibold text-gray-800">حائل</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg">
+                  <i class="fas fa-map-marker-alt text-blue-600 text-xl mb-2"></i>
+                  <p class="font-semibold text-gray-800">خميس مشيط</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg">
+                  <i class="fas fa-map-marker-alt text-blue-600 text-xl mb-2"></i>
+                  <p class="font-semibold text-gray-800">الليث</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg">
+                  <i class="fas fa-map-marker-alt text-blue-600 text-xl mb-2"></i>
+                  <p class="font-semibold text-gray-800">عنك</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg">
+                  <i class="fas fa-map-marker-alt text-blue-600 text-xl mb-2"></i>
+                  <p class="font-semibold text-gray-800">الجموم</p>
+                </div>
+                <div class="text-center p-4 bg-gray-50 rounded-lg">
+                  <i class="fas fa-map-marker-alt text-blue-600 text-xl mb-2"></i>
+                  <p class="font-semibold text-gray-800">عنيزة</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Market Entry -->
+          <div class="mb-12">
+            <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">الدخول الجديد للسوق</h3>
+            <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-xl p-8">
+              <div class="flex items-center mb-6">
+                <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mr-6">
+                  <i class="fas fa-plus text-white text-2xl"></i>
+                </div>
+                <div>
+                  <h4 class="text-xl font-bold text-gray-800">NephroPlus - التوسع الآسيوي</h4>
+                  <p class="text-gray-600">الدخول إلى السوق السعودية ديسمبر 2025</p>
+                </div>
+              </div>
+
+              <div class="grid lg:grid-cols-2 gap-8">
+                <div class="space-y-4">
+                  <div class="flex justify-between">
+                    <span class="text-gray-600">خطط الافتتاح:</span>
+                    <span class="font-bold text-green-600">ديسمبر 2025</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-gray-600">المنطقة:</span>
+                    <span class="font-semibold">المملكة العربية السعودية</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-gray-600">النموذج:</span>
+                    <span class="font-semibold">&#34;ضيوف الغسيل&#34; بدلًا من &#34;المرضى&#34;</span>
+                  </div>
+                  <div class="flex justify-between">
+                    <span class="text-gray-600">الحجم الحالي:</span>
+                    <span class="font-bold text-green-600">500+ عيادة</span>
+                  </div>
+                </div>
+
+                <div>
+                  <h5 class="font-semibold text-gray-800 mb-3">الخدمات المميزة</h5>
+                  <ul class="space-y-2">
+                    <li class="flex items-center">
+                      <i class="fas fa-plane text-green-600 ml-2"></i>
+                      <span class="text-gray-700">Holiday Dialysis</span>
+                    </li>
+                    <li class="flex items-center">
+                      <i class="fas fa-phone text-green-600 ml-2"></i>
+                      <span class="text-gray-700">Dialysis on Call</span>
+                    </li>
+                    <li class="flex items-center">
+                      <i class="fas fa-truck text-green-600 ml-2"></i>
+                      <span class="text-gray-700">Dialysis on Wheels</span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recommendations -->
+      <section id="recommendations" class="section-spacing bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+        <div class="container mx-auto px-8">
+          <h2 class="serif text-3xl font-bold mb-8 text-center">توصيات استراتيجية للمندوبين</h2>
+
+          <div class="grid lg:grid-cols-2 gap-12">
+            <div>
+              <h3 class="text-xl font-bold text-blue-300 mb-6">التصنيف الجغرافي الشامل</h3>
+              <div class="space-y-4">
+                <div class="bg-gray-800 rounded-lg p-4">
+                  <div class="flex justify-between items-center mb-2">
+                    <span class="font-semibold">شمال الرياض</span>
+                    <span class="text-blue-300 font-bold">39+ محطة</span>
+                  </div>
+                  <p class="text-sm text-gray-300">Diaverum العوالي (30)، المستشفى السعودي الألماني، المشاري (9)</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg p-4">
+                  <div class="flex justify-between items-center mb-2">
+                    <span class="font-semibold">شرق الرياض</span>
+                    <span class="text-blue-300 font-bold">100+ محطة</span>
+                  </div>
+                  <p class="text-sm text-gray-300">Diaverum مستشفى الأمير محمد (48)، مستشفى دلة، مستشفى الأمير محمد الحكومي (52)</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg p-4">
+                  <div class="flex justify-between items-center mb-2">
+                    <span class="font-semibold">وسط الرياض</span>
+                    <span class="text-blue-300 font-bold">84+ محطة</span>
+                  </div>
+                  <p class="text-sm text-gray-300">Diaverum IRCC (29)، كيمس هيلث (14)، ديماس (41)، مركز الأمير نايف</p>
+                </div>
+
+                <div class="bg-gray-800 rounded-lg p-4">
+                  <div class="flex justify-between items-center mb-2">
+                    <span class="font-semibold">جنوب الرياض</span>
+                    <span class="text-blue-300 font-bold">125 جهاز</span>
+                  </div>
+                  <p class="text-sm text-gray-300">مركز الملك سلمان لأمراض الكلى</p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h3 class="text-xl font-bold text-blue-300 mb-6">التصنيف حسب نوع الملكية</h3>
+              <div class="space-y-6">
+                <div class="border-l-4 border-red-400 pl-4">
+                  <h4 class="font-semibold text-red-300 mb-2">الحكومي الكبير</h4>
+                  <p class="text-sm text-gray-300 mb-2">مركز الملك سلمان (125)، مستشفى الملك فيصل، الحرس الوطني</p>
+                  <p class="text-xs text-gray-400">عقود ضخمة، إجراءات طويلة، دفع منتظم - <strong class="text-red-300">أولوية قصوى</strong></p>
+                </div>
+
+                <div class="border-l-4 border-blue-400 pl-4">
+                  <h4 class="font-semibold text-blue-300 mb-2">الشراكات الدولية</h4>
+                  <p class="text-sm text-gray-300 mb-2">Diaverum (107)، نيفروكير</p>
+                  <p class="text-xs text-gray-400">معايير عالمية، توريد مركزي - <strong class="text-blue-300">أولوية عالية</strong></p>
+                </div>
+
+                <div class="border-l-4 border-green-400 pl-4">
+                  <h4 class="font-semibold text-green-300 mb-2">الخاص المحلي المتوسع</h4>
+                  <p class="text-sm text-gray-300 mb-2">ديماس (41)، كيمس هيلث (14)</p>
+                  <p class="text-xs text-gray-400">مرونة عالية، قرارات سريعة - <strong class="text-green-300">أولوية عالية</strong></p>
+                </div>
+
+                <div class="border-l-4 border-yellow-400 pl-4">
+                  <h4 class="font-semibold text-yellow-300 mb-2">الخاص الصغير</h4>
+                  <p class="text-sm text-gray-300 mb-2">المشاري (9)، الخوالد</p>
+                  <p class="text-xs text-gray-400">أسهل الوصول، تجربة منتجات جديدة - <strong class="text-yellow-300">أولوية متوسطة</strong></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-12 bg-gray-800 rounded-2xl p-8">
+            <h3 class="text-2xl font-bold text-center mb-8 text-blue-300">التوصيات الاستراتيجية</h3>
+            <div class="grid lg:grid-cols-2 gap-8">
+              <div class="space-y-6">
+                <div class="flex items-start">
+                  <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-white font-bold text-sm">1</span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-white mb-2">التركيز على التحديث والاستبدال</h4>
+                    <p class="text-gray-300 text-sm">مركز الملك سلمان: أجهزة من 2004، احتمالية تحديث عالية. Diaverum: مراكز 2014-2017، قد تبدأ دورة التحديث قريبًا.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-white font-bold text-sm">2</span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-white mb-2">التخصص حسب المنتج</h4>
+                    <p class="text-gray-300 text-sm">المستهلكات اليومية: مركز الملك سلمان (3,500 جلسة/شهر). التقنيات المتقدمة: مستشفى الملك فيصل (زراعة الكلى). الحلول المنزلية: ديماس الطبي (غسيل بريتوني).</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="space-y-6">
+                <div class="flex items-start">
+                  <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-white font-bold text-sm">3</span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-white mb-2">متابعة التوسعات</h4>
+                    <p class="text-gray-300 text-sm">750 جهازًا جديدًا في مشروع 2026. مركز ديماس الثالث بحلول 2026. NephroPlus ديسمبر 2025.</p>
+                  </div>
+                </div>
+
+                <div class="flex items-start">
+                  <div class="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center mr-4 mt-1">
+                    <span class="text-white font-bold text-sm">4</span>
+                  </div>
+                  <div>
+                    <h4 class="font-semibold text-white mb-2">بناء العلاقات طويلة المدى</h4>
+                    <p class="text-gray-300 text-sm">التواصل المباشر مع مديري المشتريات والمديرين الطبيين. المشاركة في المناقصات الحكومية المعلنة. تقديم حلول متكاملة (أجهزة + صيانة + تدريب).</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- References -->
+      <section class="bg-gray-100 py-8">
+        <div class="container mx-auto px-8">
+          <h3 class="text-lg font-bold text-gray-800 mb-4">المراجع والمصادر</h3>
+          <div class="grid md:grid-cols-2 gap-4 text-sm">
+            <div id="ref-721" class="bg-white p-3 rounded">
+              <strong>[721]</strong>
+              <a href="https://www.diaverum.sa/en/diaverum-saudi-arabia/about-diaverum-saudi-arabia/" class="citation-link" target="_blank">Diaverum Saudi Arabia - Official Website</a>
+            </div>
+            <div id="ref-606" class="bg-white p-3 rounded">
+              <strong>[606]</strong>
+              <a href="https://www.moh.gov.sa/en/Ministry/MediaCenter/News/Pages/News-2014-11-18-002.aspx" class="citation-link" target="_blank">Ministry of Health - Opening Ceremony</a>
+            </div>
+            <div id="ref-624" class="bg-white p-3 rounded">
+              <strong>[624]</strong>
+              <a href="https://www.rc2.med.sa/en/AboutR2/R2components/Pages/ServiceProviderDetails.aspx?r2id=28" class="citation-link" target="_blank">King Salman Center - Official Details</a>
+            </div>
+            <div id="ref-672" class="bg-white p-3 rounded">
+              <strong>[672]</strong>
+              <a href="https://kfshrc-sa.libguides.com/kidney/pancreas/transplant" class="citation-link" target="_blank">King Faisal Specialist Hospital - Transplant Program</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+        // Mobile TOC Toggle
+        document.getElementById('mobile-toc-toggle').addEventListener('click', function() {
+            const toc = document.querySelector('.toc-fixed');
+            toc.classList.toggle('mobile-open');
+        });
+
+        // Close TOC when clicking outside on mobile
+        document.addEventListener('click', function(event) {
+            const toc = document.querySelector('.toc-fixed');
+            const mobileToggle = document.getElementById('mobile-toc-toggle');
+            
+            if (!toc.contains(event.target) && !mobileToggle.contains(event.target)) {
+                toc.classList.remove('mobile-open');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Highlight active section in TOC
+        const sections = document.querySelectorAll('section[id]');
+        const tocLinks = document.querySelectorAll('.toc-fixed a[href^="#"]');
+
+        function highlightActiveSection() {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            tocLinks.forEach(link => {
+                link.classList.remove('text-blue-200', 'font-bold');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('text-blue-200', 'font-bold');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', highlightActiveSection);
+    </script>
+  
+
+</body></html>
